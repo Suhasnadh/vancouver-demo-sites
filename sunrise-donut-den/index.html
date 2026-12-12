@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunrise Donut Den | Old-School Donuts and Coffee in Anytown</title>
+<meta name="description" content="Sunrise Donut Den: fresh donuts every morning, apple fritters, old fashioneds, bacon maple bars and hot coffee. Open early, closed when we sell out.">
+<meta name="theme-color" content="#E8622C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%23E8622C'/%3E%3Ccircle cx='32' cy='32' r='10' fill='%23FFF3E0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Rubik:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>(function(){var d=document.documentElement;if(window.matchMedia&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){d.classList.add('anim');setTimeout(function(){if(!window.__rv)d.classList.remove('anim')},2500)}})();</script>
+<style>
+:root{--cream:#FFF3E0;--paper:#FFFAF2;--orange:#E8622C;--orange-d:#B9461A;--mustard:#F2B33D;--choc:#3B2316;--choc-2:#6B4A38;--teal:#2F7F7A;--pink:#F2A7A0;--line:#EBD6BC}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Rubik,system-ui,sans-serif;color:var(--choc);background:var(--cream);font-size:17.5px;line-height:1.6}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1140px,100% - 36px);margin-inline:auto}
+.retro{font-family:Shrikhand,Georgia,serif;font-weight:400;letter-spacing:.01em}
+.notice{background:var(--choc);color:#F5DCC3;font-size:13px;text-align:center;padding:7px 14px}
+header{position:sticky;top:0;z-index:40;background:rgba(255,243,224,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:3px solid var(--choc)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.logo svg{flex:none;width:38px;height:38px}
+.logo .nm{font-family:Shrikhand,Georgia,serif;font-size:23px;color:var(--orange-d);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav ul{display:none;list-style:none;gap:4px}
+.nav ul a{display:block;text-decoration:none;font-weight:600;padding:8px 14px;border-radius:10px}
+.nav ul a:hover{background:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:14px;font-weight:700;font-size:17px;text-decoration:none;border:3px solid var(--choc);cursor:pointer;font-family:inherit;transition:transform .15s,box-shadow .15s;-webkit-tap-highlight-color:transparent}
+.btn-o{background:var(--orange);color:#fff;box-shadow:5px 5px 0 var(--choc)}
+.btn-y{background:var(--mustard);color:var(--choc);box-shadow:5px 5px 0 var(--choc)}
+.btn-w{background:#fff;color:var(--choc);box-shadow:5px 5px 0 var(--choc)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--choc)}
+.btn:active{transform:translate(4px,4px);box-shadow:1px 1px 0 var(--choc)}
+.nav .btn{display:none;padding:9px 18px;font-size:15px;box-shadow:3px 3px 0 var(--choc)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:34px 0 64px}
+.sun{position:absolute;left:50%;bottom:-40vmin;width:150vmin;height:150vmin;translate:-50% 0;pointer-events:none;opacity:.95}
+.sun i{position:absolute;inset:0;border-radius:50%;border:4.5vmin solid}
+.sun i:nth-child(1){border-color:var(--orange);inset:0}
+.sun i:nth-child(2){border-color:var(--mustard);inset:5vmin}
+.sun i:nth-child(3){border-color:var(--pink);inset:10vmin}
+.sun i:nth-child(4){border-color:var(--teal);inset:15vmin}
+.anim .sun{animation:sunup 1.6s cubic-bezier(.2,.8,.2,1) both}
+@keyframes sunup{from{transform:translateY(30%);opacity:0}to{transform:none;opacity:.95}}
+.hero-grid{position:relative;display:grid;gap:28px;align-items:center}
+.status{display:inline-flex;align-items:center;gap:9px;background:#fff;border:3px solid var(--choc);border-radius:999px;padding:6px 14px 6px 10px;font-weight:600;font-size:15px;box-shadow:3px 3px 0 var(--choc)}
+.status .dot{width:12px;height:12px;border-radius:50%;background:#2DA44E;box-shadow:0 0 0 0 rgba(45,164,78,.6);animation:pulse 2s infinite}
+.status.closed .dot{background:#C24A2C;animation:none}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(45,164,78,0)}100%{box-shadow:0 0 0 0 rgba(45,164,78,0)}}
+.hero h1{font-family:Shrikhand,Georgia,serif;font-weight:400;font-size:clamp(46px,10vw,94px);line-height:.98;margin:18px 0 14px;color:var(--choc);text-shadow:4px 4px 0 var(--mustard)}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.lead{font-size:clamp(18px,2.3vw,21px);max-width:520px;margin-bottom:26px;color:var(--choc-2)}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.disc{position:relative;width:min(440px,86vw);aspect-ratio:1;margin-inline:auto}
+.disc .ph{position:absolute;inset:12%;border-radius:50%;overflow:hidden;border:5px solid var(--choc);box-shadow:10px 10px 0 var(--choc);background:var(--mustard)}
+.disc .ph img{width:100%;height:100%;object-fit:cover}
+.disc svg.ring{position:absolute;inset:0;width:100%;height:100%;animation:spin 26s linear infinite}
+.disc svg.ring text{font:800 15px Rubik,sans-serif;letter-spacing:3.2px;fill:var(--choc)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tag{position:absolute;right:-2%;bottom:6%;background:var(--orange);color:#fff;border:3px solid var(--choc);border-radius:16px;padding:10px 14px;font-weight:700;line-height:1.2;transform:rotate(-7deg);box-shadow:4px 4px 0 var(--choc);animation:wob 4s ease-in-out infinite}
+.tag small{display:block;font-weight:500;font-size:13px;opacity:.92}
+@keyframes wob{50%{transform:rotate(-3deg) translateY(-6px)}}
+.anim .h-in{animation:rise .9s cubic-bezier(.2,.75,.2,1) both;animation-delay:var(--d,0s)}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.anim .pop{animation:pop 1s cubic-bezier(.3,1.5,.5,1) both;animation-delay:.25s}
+@keyframes pop{from{opacity:0;transform:scale(.7) rotate(-20deg)}to{opacity:1;transform:none}}
+
+/* ticker */
+.ticker{background:var(--choc);color:var(--cream);border-block:3px solid var(--choc);overflow:hidden;white-space:nowrap}
+.ticker div{display:inline-flex;gap:36px;padding:13px 0;font-family:Shrikhand,Georgia,serif;font-size:21px;animation:tick 30s linear infinite}
+.ticker span::after{content:"\25CF";margin-left:36px;color:var(--mustard);font-family:Rubik;font-size:14px;vertical-align:middle}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+section{padding:76px 0}
+.sh{max-width:640px;margin-bottom:38px}
+.k{display:inline-block;background:var(--mustard);border:2.5px solid var(--choc);border-radius:8px;padding:2px 10px;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}
+h2{font-family:Shrikhand,Georgia,serif;font-weight:400;font-size:clamp(34px,6vw,54px);line-height:1.04;margin-bottom:12px}
+.muted{color:var(--choc-2)}
+
+/* case */
+.case{background:var(--paper);border-block:3px solid var(--choc)}
+.grid{display:grid;gap:22px}
+.item{position:relative;background:#fff;border:3px solid var(--choc);border-radius:22px;padding:22px 22px 24px;box-shadow:6px 6px 0 var(--choc);transition:transform .2s,box-shadow .2s}
+.item:hover{transform:translate(-3px,-3px) rotate(-.6deg);box-shadow:9px 9px 0 var(--choc)}
+.item .dn{width:72px;height:72px;margin-bottom:14px;transition:transform .6s cubic-bezier(.3,1.4,.5,1)}
+.item:hover .dn{transform:rotate(200deg)}
+.item h3{font-size:22px;font-weight:800;margin-bottom:4px}
+.item p{color:var(--choc-2);font-size:16px}
+.item .fav{position:absolute;top:16px;right:16px;font-size:12px;font-weight:700;background:var(--pink);border:2px solid var(--choc);border-radius:999px;padding:2px 9px}
+
+/* early */
+.early-grid{display:grid;gap:34px;align-items:center}
+.stack{position:relative;min-height:380px}
+.stack figure{position:absolute;border:4px solid var(--choc);border-radius:20px;overflow:hidden;box-shadow:8px 8px 0 var(--choc);background:var(--mustard)}
+.stack figure img{width:100%;height:100%;object-fit:cover}
+.stack .a{left:0;top:0;width:68%;aspect-ratio:4/3;transform:rotate(-3deg)}
+.stack .b{right:0;bottom:0;width:58%;aspect-ratio:1;transform:rotate(4deg)}
+.meter{margin-top:26px;background:#fff;border:3px solid var(--choc);border-radius:18px;padding:18px 18px 14px;box-shadow:5px 5px 0 var(--choc)}
+.meter h3{font-size:16px;font-weight:700;margin-bottom:12px}
+.bars{display:flex;align-items:flex-end;gap:8px;height:110px}
+.bars div{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;height:100%;justify-content:flex-end}
+.bars i{display:block;width:100%;border-radius:8px 8px 3px 3px;background:var(--mustard);border:2px solid var(--choc);height:var(--h);transform-origin:bottom}
+.bars div.hot i{background:var(--orange)}
+.anim .meter.in .bars i{animation:grow .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d)}
+@keyframes grow{from{transform:scaleY(0)}}
+.bars span{font-size:12px;font-weight:600;color:var(--choc-2)}
+.meter p{font-size:14px;color:var(--choc-2);margin-top:10px}
+
+/* dozen */
+.dozen{background:var(--orange);color:#fff;border-block:3px solid var(--choc)}
+.dozen-in{display:grid;gap:26px;align-items:center}
+.dozen h2{color:#fff;text-shadow:4px 4px 0 var(--choc)}
+.dozen p{font-size:19px;max-width:520px;margin-bottom:22px}
+.box{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;background:#F7D7A8;border:4px solid var(--choc);border-radius:18px;padding:16px;box-shadow:8px 8px 0 var(--choc);max-width:420px}
+.box span{aspect-ratio:1;border-radius:50%;border:3px solid var(--choc);background:radial-gradient(circle,#F7D7A8 0 22%,transparent 23%),var(--c);transition:transform .3s}
+.anim .box.in span{animation:drop .6s cubic-bezier(.3,1.5,.5,1) both;animation-delay:calc(var(--i)*70ms)}
+@keyframes drop{from{opacity:0;transform:translateY(-40px) scale(.6)}}
+.box span:hover{transform:scale(1.12) rotate(20deg)}
+
+/* nook */
+.nook-grid{display:grid;gap:22px}
+.perk{display:flex;gap:16px;align-items:flex-start;background:#fff;border:3px solid var(--choc);border-radius:18px;padding:18px;box-shadow:5px 5px 0 var(--choc)}
+.perk svg{flex:none;width:44px;height:44px}
+.perk h3{font-size:19px;font-weight:800}
+.perk p{color:var(--choc-2);font-size:16px}
+
+/* visit */
+.visit{background:var(--paper);border-top:3px solid var(--choc)}
+.v-grid{display:grid;gap:22px}
+.card{background:#fff;border:3px solid var(--choc);border-radius:20px;padding:24px;box-shadow:6px 6px 0 var(--choc)}
+.card h3{font-family:Shrikhand,Georgia,serif;font-weight:400;font-size:26px;margin-bottom:10px}
+table{width:100%;border-collapse:collapse;font-size:16.5px}
+td{padding:8px 0;border-bottom:2px dashed var(--line)}
+td:last-child{text-align:right;font-weight:600}
+tr.today td{color:var(--orange-d);font-weight:800}
+tr.today td:first-child::after{content:" (today)";font-weight:500;font-size:13px}
+footer{background:var(--choc);color:#E9CFB4;padding:30px 0 34px;font-size:14px}
+footer .wrap{display:flex;flex-direction:column;gap:6px}
+footer small{opacity:.8}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--cream);border-top:3px solid var(--choc)}
+.mbar .btn{padding:12px;box-shadow:3px 3px 0 var(--choc)}
+footer{padding-bottom:110px}
+
+@media(min-width:720px){.grid{grid-template-columns:repeat(2,1fr)}.nook-grid{grid-template-columns:repeat(3,1fr)}.v-grid{grid-template-columns:1.1fr 1fr}}
+@media(min-width:900px){
+ .nav ul{display:flex}.nav .btn{display:inline-flex}
+ .hero{padding:60px 0 96px}.hero-grid{grid-template-columns:1.05fr .95fr}
+ .grid{grid-template-columns:repeat(3,1fr)}
+ .early-grid,.dozen-in{grid-template-columns:1fr 1fr}
+ .stack{min-height:440px}
+ .mbar{display:none}footer{padding-bottom:34px}
+ .sun{left:78%;bottom:-62vmin;width:120vmin;height:120vmin}
+}
+
+html{overflow-x:hidden}@supports(overflow:clip){html{overflow-x:clip}}
+.anim [data-r]{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.75,.2,1);transition-delay:var(--d,0s)}
+.anim [data-r="left"]{transform:translateX(-34px)}
+.anim [data-r="right"]{transform:translateX(34px)}
+.anim [data-r="zoom"]{transform:scale(.92)}
+.anim [data-r].in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Bakery", "name": "Sunrise Donut Den", "telephone": "+1-555-010-0172", "openingHours": ["Mo-Fr 05:30-13:00", "Sa-Su 06:00-13:00"]}</script>
+<style></style>
+</head>
+<body id="top">
+<div class="notice">Sample website design. The business name and details on this page are placeholders.</div>
+<header><div class="wrap nav">
+ <a class="logo" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="#E8622C" stroke="#3B2316" stroke-width="3"/><path d="M6 17c3-5 7-3 9-6s6-3 9 0 7 1 10 6" fill="none" stroke="#F2A7A0" stroke-width="4" stroke-linecap="round"/><circle cx="20" cy="20" r="5.5" fill="#FFF3E0" stroke="#3B2316" stroke-width="3"/></svg><span class="nm">Sunrise Donut Den</span></a>
+ <ul><li><a href="#case">The case</a></li><li><a href="#early">Get here early</a></li><li><a href="#dozen">Dozens</a></li><li><a href="#visit">Visit</a></li></ul>
+ <a class="btn btn-o" href="tel:+15550100172">Call (555) 010-0172</a>
+</div></header>
+<main>
+<section class="hero">
+ <div class="sun" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+ <div class="wrap hero-grid">
+  <div>
+   <span class="status h-in" id="st" style="--d:.05s"><span class="dot"></span><span id="stTxt">Checking the fryer&hellip;</span></span>
+   <h1 class="h-in" style="--d:.15s">Donuts made <em>before</em> sunrise.</h1>
+   <p class="lead h-in" style="--d:.3s">Old-school donuts and hot coffee, fried fresh every morning. Locals have been lining up for our fritters for years.</p>
+   <div class="cta h-in" style="--d:.45s"><a class="btn btn-o" href="#visit">Find us</a><a class="btn btn-w" href="tel:+15550100172">Call (555) 010-0172</a></div>
+  </div>
+  <div class="disc pop">
+   <svg class="ring" viewBox="0 0 300 300" aria-hidden="true"><defs><path id="c" d="M150 150m-136 0a136 136 0 1 1 272 0a136 136 0 1 1-272 0"/></defs><text><textPath href="#c">FRESH EVERY MORNING &#9679; OLD-SCHOOL DONUTS &#9679; GREAT COFFEE &#9679;</textPath></text></svg>
+   <div class="ph"><img src="https://images.unsplash.com/photo-1527904324834-3bda86da6771?auto=format&fit=crop&w=900&q=70" srcset="https://images.unsplash.com/photo-1527904324834-3bda86da6771?auto=format&fit=crop&w=480&q=70 480w, https://images.unsplash.com/photo-1527904324834-3bda86da6771?auto=format&fit=crop&w=700&q=70 700w, https://images.unsplash.com/photo-1527904324834-3bda86da6771?auto=format&fit=crop&w=900&q=70 900w, https://images.unsplash.com/photo-1527904324834-3bda86da6771?auto=format&fit=crop&w=1200&q=70 1200w" sizes="(min-width:900px) 380px, 70vw" alt="A heap of glazed and frosted donuts" width="900" height="900" fetchpriority="high"></div>
+   <div class="tag">1,000+ reviews<small>and still a neighborhood shop</small></div>
+  </div>
+ </div>
+</section>
+<div class="ticker" aria-hidden="true"><div><span>Apple fritters</span><span>Old fashioned</span><span>Bacon maple bars</span><span>Cherry fritters</span><span>Hot coffee</span><span>Apple fritters</span><span>Old fashioned</span><span>Bacon maple bars</span><span>Cherry fritters</span><span>Hot coffee</span></div></div>
+
+<section class="case" id="case">
+ <div class="wrap">
+  <div class="sh" data-r><span class="k">In the case</span><h2>The ones people line up for</h2><p class="muted">Light, fresh and gone by lunch. Here&rsquo;s what regulars order first.</p></div>
+  <div class="grid" id="caseGrid"></div>
+ </div>
+</section>
+
+<section id="early">
+ <div class="wrap early-grid">
+  <div class="stack" data-r="left">
+   <figure class="a"><img src="https://images.unsplash.com/photo-1618411640018-972400a01458?auto=format&fit=crop&w=1000&q=70" srcset="https://images.unsplash.com/photo-1618411640018-972400a01458?auto=format&fit=crop&w=480&q=70 480w, https://images.unsplash.com/photo-1618411640018-972400a01458?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1618411640018-972400a01458?auto=format&fit=crop&w=1200&q=70 1200w" sizes="(min-width:900px) 380px, 66vw" loading="lazy" decoding="async" alt="Rows of glazed and frosted donuts" width="1200" height="900"></figure>
+   <figure class="b"><img src="https://images.unsplash.com/photo-1551106652-a5bcf4b29ab6?auto=format&fit=crop&w=800&q=70" srcset="https://images.unsplash.com/photo-1551106652-a5bcf4b29ab6?auto=format&fit=crop&w=400&q=70 400w, https://images.unsplash.com/photo-1551106652-a5bcf4b29ab6?auto=format&fit=crop&w=700&q=70 700w, https://images.unsplash.com/photo-1551106652-a5bcf4b29ab6?auto=format&fit=crop&w=1000&q=70 1000w" sizes="(min-width:900px) 320px, 56vw" loading="lazy" decoding="async" alt="A stack of sprinkle and chocolate-drizzle donuts on a plate" width="900" height="900"></figure>
+  </div>
+  <div>
+   <div class="sh" data-r style="margin-bottom:0"><span class="k">Pro tip</span><h2>Early birds get the fritters</h2><p class="muted">We open at dawn and close when the case is empty, usually around 1 PM. Weekends move fastest, so come early if you have a favorite.</p></div>
+   <div class="meter" data-r><h3>How busy it gets on a Saturday</h3>
+    <div class="bars" id="bars"></div>
+    <p>Saturday mornings are the busiest time of the week.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="dozen" id="dozen">
+ <div class="wrap dozen-in">
+  <div data-r><h2>Bring a dozen to work</h2><p>Office meeting, birthday, team breakfast or a Sunday with the family. Call ahead and we&rsquo;ll have your box ready when you walk in.</p><a class="btn btn-y" href="tel:+15550100172">Call to order a dozen</a></div>
+  <div class="box" data-r="zoom" aria-hidden="true" id="box"></div>
+ </div>
+</section>
+
+<section id="nook">
+ <div class="wrap">
+  <div class="sh" data-r><span class="k">Stay a while</span><h2>Grab a seat in the nook</h2><p class="muted">Not just grab and go. Pull up a chair, stay for a second cup and say hi to the regulars.</p></div>
+  <div class="nook-grid">
+   <div class="perk" data-r style="--d:0s"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="7" y="9" width="30" height="26" rx="3" fill="#F2B33D" stroke="#3B2316" stroke-width="3"/><path d="M22 9v26M12 16h6M12 22h6M26 16h6M26 22h6" stroke="#3B2316" stroke-width="3" stroke-linecap="round"/></svg><div><h3>A cozy reading nook</h3><p>Coffee, a donut and a book. No rush.</p></div></div>
+   <div class="perk" data-r style="--d:.1s"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M6 18h32M10 18l-4 16M34 18l4 16M14 26h16M22 18V10" stroke="#3B2316" stroke-width="3" stroke-linecap="round" fill="none"/><rect x="6" y="14" width="32" height="5" rx="2" fill="#E8622C" stroke="#3B2316" stroke-width="3"/></svg><div><h3>Picnic tables</h3><p>Bring the kids, meet a friend, share a box.</p></div></div>
+   <div class="perk" data-r style="--d:.2s"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="12" width="32" height="22" rx="4" fill="#2F7F7A" stroke="#3B2316" stroke-width="3"/><path d="M6 19h32" stroke="#3B2316" stroke-width="3"/><path d="M12 27h8" stroke="#FFF3E0" stroke-width="3" stroke-linecap="round"/></svg><div><h3>Easy in, easy out</h3><p>Free parking, cards and tap-to-pay, wheelchair accessible.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="visit" id="visit">
+ <div class="wrap">
+  <div class="sh" data-r><span class="k">Visit</span><h2>Come hungry, come early</h2></div>
+  <div class="v-grid">
+   <div class="card" data-r="left"><h3>Hours</h3><table id="hours">
+    <tr data-d="1"><td>Monday</td><td>5:30 AM to 1 PM</td></tr><tr data-d="2"><td>Tuesday</td><td>5:30 AM to 1 PM</td></tr><tr data-d="3"><td>Wednesday</td><td>5:30 AM to 1 PM</td></tr><tr data-d="4"><td>Thursday</td><td>5:30 AM to 1 PM</td></tr><tr data-d="5"><td>Friday</td><td>5:30 AM to 1 PM</td></tr><tr data-d="6"><td>Saturday</td><td>6 AM to 1 PM</td></tr><tr data-d="0"><td>Sunday</td><td>6 AM to 1 PM</td></tr></table>
+    <p class="muted" style="font-size:14px;margin-top:12px">Or until we sell out.</p></div>
+   <div class="card" data-r="right"><h3>Find us</h3><p class="muted" style="font-size:18px">300 Sunrise Avenue<br>Anytown, USA<br>Free parking out front</p>
+    <div class="cta" style="margin-top:22px"><a class="btn btn-o" href="#visit" target="_blank" rel="noopener">Get directions</a><a class="btn btn-w" href="tel:+15550100172">Call (555) 010-0172</a></div></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap"><span>&copy; <span id="yr"></span> Sunrise Donut Den</span><span>300 Sunrise Avenue, Anytown</span><small>Photos: Anna Sullivan, Annie Spratt and Kobby Mendez on Unsplash.</small></div></footer>
+<div class="mbar"><a class="btn btn-o" href="tel:+15550100172">Call</a><a class="btn btn-w" href="#visit" target="_blank" rel="noopener">Directions</a></div>
+<script>
+const items=[["Apple fritter","Crackly glaze, soft middle, real apple in every bite.","#D99A4E",1],["Old fashioned","The classic cake donut with those crunchy edges.","#C98A4B",0],["Bacon maple bar","Maple icing and bacon. Sweet, salty, gone fast.","#B9703A",1],["Cherry fritter","The apple fritter&rsquo;s cherry cousin. A regular&rsquo;s secret.","#C2414B",0],["Fresh coffee","Hot, strong and refilled while you decide.","#5A3A28",0],["Mixed dozen","Can&rsquo;t pick? Let us fill a box for you.","#F2A7A0",0]];
+const g=document.getElementById('caseGrid');
+items.forEach(([t,d,c,f],i)=>{const icon=t==='Fresh coffee'?`<svg class="dn" viewBox="0 0 72 72" aria-hidden="true"><path d="M14 26h36v18a16 16 0 0 1-16 16h-4a16 16 0 0 1-16-16z" fill="${c}" stroke="#3B2316" stroke-width="3.5"/><path d="M50 32h4a7 7 0 0 1 0 14h-5" fill="none" stroke="#3B2316" stroke-width="3.5"/><path d="M26 10c-3 4 3 6 0 10M36 8c-3 4 3 6 0 10" stroke="#3B2316" stroke-width="3" fill="none" stroke-linecap="round"/></svg>`:`<svg class="dn" viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="30" fill="${c}" stroke="#3B2316" stroke-width="3.5"/><path d="M10 32c5-9 12-5 16-11s11-5 15 0 12 2 21 11" fill="none" stroke="#FFF3E0" stroke-width="5" stroke-linecap="round" opacity=".55"/><circle cx="36" cy="36" r="10" fill="#FFFAF2" stroke="#3B2316" stroke-width="3.5"/></svg>`;g.insertAdjacentHTML('beforeend',`<article class="item" data-r style="--d:${(i%3)*0.08}s">${f?'<span class="fav">Crowd favorite</span>':''}${icon}<h3>${t}</h3><p>${d}</p></article>`)});
+const busy=[["6a",35],["7a",60],["8a",88,1],["9a",100,1],["10a",80,1],["11a",55],["12p",30]];
+const b=document.getElementById('bars');busy.forEach(([l,h,hot],i)=>b.insertAdjacentHTML('beforeend',`<div class="${hot?'hot':''}"><i style="--h:${h}%;--d:${i*0.08}s"></i><span>${l}</span></div>`));
+const cols=["#D99A4E","#F2A7A0","#5A3A28","#C2414B","#F2B33D","#C98A4B","#2F7F7A","#F2A7A0","#B9703A","#5A3A28","#D99A4E","#C2414B"];
+const bx=document.getElementById('box');cols.forEach((c,i)=>bx.insertAdjacentHTML('beforeend',`<span style="--c:${c};--i:${i}"></span>`));
+const H={0:[360,780],1:[330,780],2:[330,780],3:[330,780],4:[330,780],5:[330,780],6:[360,780]};
+const now=new Date(),d=now.getDay(),m=now.getHours()*60+now.getMinutes(),[o,c]=H[d];
+document.querySelector('#hours tr[data-d="'+d+'"]')?.classList.add('today');
+const st=document.getElementById('st'),tx=document.getElementById('stTxt');
+const fmt=x=>{let h=Math.floor(x/60),mm=x%60,ap=h>=12?'PM':'AM';h=h%12||12;return h+(mm?':'+String(mm).padStart(2,'0'):'')+' '+ap};
+if(m>=o&&m<c){tx.textContent='Open now until '+fmt(c)+', while they last'}else{st.classList.add('closed');const nd=m<o?d:(d+1)%7;tx.textContent='Closed now. Fresh donuts '+(m<o?'today':'tomorrow')+' at '+fmt(H[nd][0])}
+document.getElementById('yr').textContent=now.getFullYear();
+
+(function(){window.__rv=1;var d=document.documentElement;if(!d.classList.contains('anim'))return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -30px 0px'});
+document.querySelectorAll('[data-r]').forEach(function(el){io.observe(el)});
+window.addEventListener('scroll',function(){d.classList.toggle('scrolled',scrollY>12)},{passive:true});
+})();
+
+</script>
+</body>
+</html>

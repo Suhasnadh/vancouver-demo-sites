@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phở Xanh | Vietnamese Noodle Soup and Rice Plates in Anytown</title>
+<meta name="description" content="Phở Xanh: family-run Vietnamese kitchen with clean, slow-simmered broth, bún bò Huế, curry noodle soup, grilled pork rice plates and plenty of vegan options.">
+<meta name="theme-color" content="#FBF7EE">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M6 30h52a26 26 0 0 1-52 0z' fill='%232F6B3F'/%3E%3Cpath d='M24 22c-4-6 4-8 0-14M36 22c-4-6 4-8 0-14' stroke='%23E9A23B' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet">
+<script>(function(){var d=document.documentElement;if(window.matchMedia&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){d.classList.add('anim');setTimeout(function(){if(!window.__rv)d.classList.remove('anim')},2500)}})();</script>
+<style>
+:root{--herb:#2F6B3F;--herb-d:#1E4A2A;--leaf:#A8C66C;--leaf-l:#E4EFCF;--broth:#E9A23B;--broth-l:#FBE7C2;--bone:#FBF7EE;--ink:#1D241E;--muted:#5D665E;--line:#E4E0D2;--chili:#D2462D}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Be Vietnam Pro",system-ui,sans-serif;color:var(--ink);background:var(--bone);font-size:17px;line-height:1.65}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1140px,100% - 36px);margin-inline:auto}
+.notice{background:var(--herb-d);color:#DDE9D2;font-size:13px;text-align:center;padding:7px 14px}
+header{position:sticky;top:0;z-index:40;background:rgba(251,247,238,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:box-shadow .3s}
+.scrolled header{box-shadow:0 1px 0 var(--line),0 10px 30px rgba(29,36,30,.06)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.logo svg{flex:none;width:40px;height:40px}
+.logo .nm{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:25px;color:var(--herb-d);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav ul{display:none;list-style:none;gap:4px}
+.nav ul a{display:block;text-decoration:none;font-weight:500;padding:8px 14px;border-radius:999px;transition:background .2s}
+.nav ul a:hover{background:var(--leaf-l)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;font-weight:700;font-size:16.5px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:transform .2s,background .2s,box-shadow .2s;-webkit-tap-highlight-color:transparent}
+.btn:hover{transform:translateY(-2px)}
+.btn-h{background:var(--herb);color:#fff;box-shadow:0 10px 24px rgba(47,107,63,.28)}
+.btn-h:hover{background:var(--herb-d)}
+.btn-b{background:var(--broth);color:var(--ink);box-shadow:0 10px 24px rgba(233,162,59,.3)}
+.btn-o{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.nav .btn{display:none;padding:9px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:30px 0 70px}
+.hero-grid{position:relative;display:grid;gap:30px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:8px;background:var(--leaf-l);color:var(--herb-d);border-radius:999px;padding:6px 14px;font-weight:600;font-size:14.5px}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--herb)}
+.chip.closed{background:#F7DED6;color:#8F2A17}.chip.closed i{background:var(--chili)}
+.hero h1{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:clamp(44px,9vw,88px);line-height:1;letter-spacing:-.02em;margin:18px 0 16px;color:var(--herb-d)}
+.hero h1 span{color:var(--broth);font-style:italic;font-weight:500}
+.lead{font-size:clamp(18px,2.2vw,20.5px);color:var(--muted);max-width:500px;margin-bottom:28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.bowl{position:relative;width:min(500px,92vw);margin-inline:auto;aspect-ratio:1}
+.bowl .ph{position:absolute;inset:9% 9% 9% 9%;border-radius:50%;overflow:hidden;box-shadow:0 40px 70px rgba(29,36,30,.25),0 0 0 14px #fff,0 0 0 15px var(--line)}
+.bowl .ph img{width:100%;height:100%;object-fit:cover}
+.anim .bowl .ph img{animation:slow 40s linear infinite}
+@keyframes slow{to{transform:rotate(360deg) scale(1.05)}}
+.steam{position:absolute;left:28%;right:28%;top:-6%;height:46%;pointer-events:none;z-index:2}
+.steam path{fill:none;stroke:#fff;stroke-width:9;stroke-linecap:round;opacity:0;filter:blur(3px)}
+.anim .steam path{animation:steam 4.5s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes steam{0%{opacity:0;transform:translateY(40px) scaleY(.7)}30%{opacity:.85}100%{opacity:0;transform:translateY(-30px) scaleY(1.1)}}
+.leaf{position:absolute;width:44px;height:24px;border-radius:0 100% 0 100%;background:linear-gradient(135deg,var(--leaf),var(--herb));z-index:3;animation:float 6s ease-in-out infinite}
+.leaf.l1{left:2%;top:22%;rotate:-25deg}
+.leaf.l2{right:4%;top:10%;rotate:30deg;width:34px;height:18px;animation-delay:-2s}
+.leaf.l3{right:0;bottom:24%;rotate:-60deg;animation-delay:-4s}
+.lime{position:absolute;left:4%;bottom:8%;width:70px;height:70px;border-radius:50%;background:radial-gradient(circle,#D9EA9B 0 52%,#8FB33E 53% 62%,#C9DE7E 63%);z-index:3;box-shadow:0 10px 20px rgba(0,0,0,.15);animation:float 7s ease-in-out infinite reverse}
+@keyframes float{50%{translate:0 -12px}}
+.anim .h-in{animation:rise .9s cubic-bezier(.2,.75,.2,1) both;animation-delay:var(--d,0s)}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.anim .bowl{animation:bowlin 1.3s cubic-bezier(.2,.8,.2,1) both}
+@keyframes bowlin{from{opacity:0;transform:translateY(40px) scale(.92)}}
+
+section{padding:80px 0}
+.sh{max-width:640px;margin-bottom:38px}
+.k{display:inline-block;color:var(--herb);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;margin-bottom:10px}
+h2{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:clamp(34px,5.6vw,52px);line-height:1.06;letter-spacing:-.015em;margin-bottom:12px;color:var(--herb-d)}
+.muted{color:var(--muted)}
+
+/* layers */
+.layers{background:#fff;border-block:1px solid var(--line)}
+.l-grid{display:grid;gap:34px;align-items:center}
+.diagram{position:relative;max-width:420px;margin-inline:auto;width:100%}
+.diagram svg{width:100%;height:auto;overflow:visible}
+.diagram .lay{transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .4s;cursor:pointer}
+.diagram.split .lay{transform:translateY(var(--y))}
+.layer-list{display:grid;gap:10px}
+.layer-list button{display:flex;gap:14px;align-items:flex-start;text-align:left;font:inherit;background:var(--bone);border:1.5px solid transparent;border-radius:16px;padding:16px;cursor:pointer;transition:border-color .2s,background .2s,transform .2s;color:inherit}
+.layer-list button:hover,.layer-list button.on{border-color:var(--herb);background:#fff;transform:translateX(4px)}
+.layer-list b{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--c);color:#fff;font-weight:800}
+.layer-list h3{font-size:17.5px;font-weight:700;line-height:1.3}
+.layer-list p{font-size:15px;color:var(--muted)}
+
+/* dishes */
+.d-grid{display:grid;gap:22px}
+.dish{background:#fff;border-radius:22px;overflow:hidden;border:1px solid var(--line);transition:transform .3s,box-shadow .3s}
+.dish:hover{transform:translateY(-6px);box-shadow:0 22px 40px rgba(29,36,30,.12)}
+.dish figure{aspect-ratio:4/3;overflow:hidden;background:var(--broth-l)}
+.dish figure img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.dish:hover figure img{transform:scale(1.06)}
+.dish .b{padding:18px 20px 22px}
+.dish h3{font-size:19px;font-weight:700;line-height:1.3}
+.dish .vi{font-family:Fraunces,serif;font-style:italic;color:var(--broth);font-size:16px}
+.dish p{color:var(--muted);font-size:15px;margin-top:6px}
+.dish .tg{display:inline-block;margin-top:10px;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--leaf-l);color:var(--herb-d)}
+.dish .tg.hot{background:#F7DED6;color:#8F2A17}
+.mini{display:grid;gap:12px;margin-top:22px}
+.mini div{display:flex;justify-content:space-between;gap:16px;padding:16px 18px;background:#fff;border:1px solid var(--line);border-radius:14px}
+.mini span{color:var(--muted);font-size:15px}
+
+/* veg + tea */
+.green{background:var(--herb);color:#fff;overflow:hidden;position:relative}
+.green h2{color:#fff}.green .k{color:var(--leaf)}.green .muted{color:#D2E3CC}
+.g-grid{display:grid;gap:30px;align-items:center}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.badges span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px}
+.g-pic{border-radius:24px;overflow:hidden;aspect-ratio:4/3}
+.g-pic img{width:100%;height:100%;object-fit:cover}
+.drift{position:absolute;inset:0;pointer-events:none}
+.drift i{position:absolute;width:26px;height:14px;border-radius:0 100% 0 100%;background:rgba(168,198,108,.35);animation:drift linear infinite}
+@keyframes drift{from{transform:translate(0,110%) rotate(0)}to{transform:translate(60px,-40vh) rotate(260deg)}}
+
+/* visit */
+.v-grid{display:grid;gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px}
+.card h3{font-family:Fraunces,serif;font-weight:700;font-size:25px;color:var(--herb-d);margin-bottom:10px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+td{padding:8px 0;border-bottom:1px solid var(--line)}
+td:last-child{text-align:right;font-weight:600}
+tr.today td{color:var(--herb);font-weight:800}
+tr.today td:first-child::after{content:" \00b7 today";font-weight:500;font-size:13px}
+footer{background:var(--herb-d);color:#C6D8C1;padding:30px 0 34px;font-size:14px}
+footer .wrap{display:flex;flex-direction:column;gap:6px}footer small{opacity:.8}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(251,247,238,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line)}
+.mbar .btn{padding:12px}
+footer{padding-bottom:110px}
+
+@media(min-width:720px){.d-grid{grid-template-columns:repeat(2,1fr)}.mini{grid-template-columns:1fr 1fr}.v-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:900px){
+ .nav ul{display:flex}.nav .btn{display:inline-flex}
+ .hero{padding:56px 0 96px}.hero-grid{grid-template-columns:1fr 1fr}
+ .l-grid,.g-grid{grid-template-columns:1fr 1fr}
+ .d-grid{grid-template-columns:repeat(3,1fr)}.v-grid{grid-template-columns:repeat(3,1fr)}
+ .mbar{display:none}footer{padding-bottom:34px}
+}
+
+html{overflow-x:hidden}@supports(overflow:clip){html{overflow-x:clip}}
+.anim [data-r]{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.75,.2,1);transition-delay:var(--d,0s)}
+.anim [data-r="left"]{transform:translateX(-34px)}
+.anim [data-r="right"]{transform:translateX(34px)}
+.anim [data-r="zoom"]{transform:scale(.92)}
+.anim [data-r].in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "Phở Xanh", "servesCuisine": "Vietnamese", "telephone": "+1-555-010-0164", "openingHours": ["Mo-Fr 10:00-19:00", "Sa 10:00-17:00"]}</script>
+<style></style>
+</head>
+<body id="top">
+<div class="notice">Sample website design. The business name and details on this page are placeholders.</div>
+<header><div class="wrap nav">
+ <a class="logo" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M3 19h34a17 17 0 0 1-34 0z" fill="#2F6B3F"/><path d="M14 14c-3-4 3-5 0-10M22 14c-3-4 3-5 0-10" stroke="#E9A23B" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M30 4L20 17M34 6L22 17" stroke="#1D241E" stroke-width="2" stroke-linecap="round"/></svg><span class="nm">Phở Xanh</span></a>
+ <ul><li><a href="#bowl">The broth</a></li><li><a href="#dishes">Favorites</a></li><li><a href="#veg">Veg &amp; tea</a></li><li><a href="#visit">Visit</a></li></ul>
+ <a class="btn btn-h" href="#visit">Order takeout</a>
+</div></header>
+<main>
+<section class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <span class="chip h-in" id="st" style="--d:.05s"><i></i><span id="stTxt">Family-run Vietnamese kitchen</span></span>
+   <h1 class="h-in" style="--d:.15s">Clean broth. <span>Fresh herbs.</span> Big bowls.</h1>
+   <p class="lead h-in" style="--d:.3s">A cozy, family-run spot with fast service and generous bowls. Locals rave about the broth, the curry soup and the grilled pork.</p>
+   <div class="cta h-in" style="--d:.45s"><a class="btn btn-h" href="#visit">Order takeout</a><a class="btn btn-o" href="tel:+15550100164">Call (555) 010-0164</a></div>
+  </div>
+  <div class="bowl">
+   <svg class="steam" viewBox="0 0 200 160" aria-hidden="true"><path d="M50 150c-20-30 20-50 0-80s20-50 0-70" style="--d:0s"/><path d="M100 150c-20-30 20-50 0-80s20-50 0-70" style="--d:1.4s"/><path d="M150 150c-20-30 20-50 0-80s20-50 0-70" style="--d:2.8s"/></svg>
+   <div class="ph"><img src="https://images.unsplash.com/photo-1766050586763-723571af4dde?auto=format&fit=crop&w=1000&q=70" srcset="https://images.unsplash.com/photo-1766050586763-723571af4dde?auto=format&fit=crop&w=480&q=70 480w, https://images.unsplash.com/photo-1766050586763-723571af4dde?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1766050586763-723571af4dde?auto=format&fit=crop&w=1000&q=70 1000w, https://images.unsplash.com/photo-1766050586763-723571af4dde?auto=format&fit=crop&w=1400&q=70 1400w" sizes="(min-width:900px) 420px, 76vw" alt="A bowl of beef pho with rice noodles and herbs" width="1000" height="1000" fetchpriority="high"></div>
+   <i class="leaf l1" aria-hidden="true"></i><i class="leaf l2" aria-hidden="true"></i><i class="leaf l3" aria-hidden="true"></i><i class="lime" aria-hidden="true"></i>
+  </div>
+ </div>
+</section>
+
+<section class="layers" id="bowl">
+ <div class="wrap l-grid">
+  <div class="diagram" id="dia" data-r="zoom">
+   <svg viewBox="0 0 400 380" aria-hidden="true">
+    <g class="lay" data-l="3" style="--y:-96px"><path d="M120 120c20-26 40-8 54-24M210 110c22-18 46-6 62-26M160 96c12-20 30-16 40-30" stroke="#2F6B3F" stroke-width="11" stroke-linecap="round" fill="none"/><circle cx="270" cy="112" r="16" fill="#C9DE7E" stroke="#8FB33E" stroke-width="4"/><circle cx="140" cy="108" r="6" fill="#D2462D"/></g>
+    <g class="lay" data-l="2" style="--y:-62px"><path d="M108 168c40-22 70 10 110-8s70 4 82 10" stroke="#B5543A" stroke-width="18" stroke-linecap="round" fill="none"/><path d="M128 186c40-18 80 6 150-6" stroke="#8C3B2B" stroke-width="14" stroke-linecap="round" fill="none"/></g>
+    <g class="lay" data-l="1" style="--y:-30px"><path d="M84 214c30 10 60-12 90 0s60-12 90 0 40-8 54 0M84 230c30 10 60-12 90 0s60-12 90 0 40-8 54 0" stroke="#F4ECDA" stroke-width="9" stroke-linecap="round" fill="none"/></g>
+    <g class="lay" data-l="0"><ellipse cx="200" cy="222" rx="140" ry="26" fill="#E9A23B"/><ellipse cx="200" cy="222" rx="140" ry="26" fill="url(#g)" opacity=".6"/></g>
+    <defs><radialGradient id="g"><stop offset="0" stop-color="#FBE7C2"/><stop offset="1" stop-color="#E9A23B" stop-opacity="0"/></radialGradient></defs>
+    <path d="M50 222h300c0 80-64 140-150 140S50 302 50 222z" fill="#fff" stroke="#1D241E" stroke-width="5"/>
+    <path d="M70 262h260" stroke="#2F6B3F" stroke-width="5" stroke-dasharray="14 10"/>
+   </svg>
+  </div>
+  <div>
+   <div class="sh" data-r style="margin-bottom:22px"><span class="k">What&rsquo;s in the bowl</span><h2>It all starts with the broth</h2><p class="muted">Tap a layer to see how a bowl comes together.</p></div>
+   <div class="layer-list" id="ll">
+    <button data-l="0"><b style="--c:#E9A23B">1</b><div><h3>The broth</h3><p>Clear, clean and simmered for hours. People come back for this alone.</p></div></button>
+    <button data-l="1"><b style="--c:#C7B48A">2</b><div><h3>Rice noodles</h3><p>Soft, springy and plenty of them.</p></div></button>
+    <button data-l="2"><b style="--c:#B5543A">3</b><div><h3>Your protein</h3><p>Beef, chicken or tofu. Generous every time.</p></div></button>
+    <button data-l="3"><b style="--c:#2F6B3F">4</b><div><h3>Herbs, lime and chili</h3><p>Finish it your way, as fresh or as spicy as you like.</p></div></button>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="dishes">
+ <div class="wrap">
+  <div class="sh" data-r><span class="k">House favorites</span><h2>What regulars order</h2><p class="muted">Soups, salads and rice plates. Big portions, fast service.</p></div>
+  <div class="d-grid">
+   <article class="dish" data-r style="--d:0s"><figure><img src="https://images.unsplash.com/photo-1701480253822-1842236c9a97?auto=format&fit=crop&w=800&q=70" loading="lazy" decoding="async" alt="A bowl of noodle soup with bean sprouts and basil" width="800" height="600"></figure><div class="b"><span class="vi">Bún Bò Huế</span><h3>Spicy beef noodle soup</h3><p>Lemongrass, chili and thick round noodles. Bold and warming.</p><span class="tg hot">Spicy</span></div></article>
+   <article class="dish" data-r style="--d:.1s"><figure><img src="https://images.unsplash.com/photo-1631709497146-a239ef373cf1?auto=format&fit=crop&w=800&q=70" loading="lazy" decoding="async" alt="A bowl of noodle soup with greens and chopsticks" width="800" height="600"></figure><div class="b"><span class="vi">Bún Cà Ri Gà</span><h3>Chicken curry soup with vermicelli</h3><p>Silky coconut curry broth, tender chicken, soft noodles.</p><span class="tg">Comfort pick</span></div></article>
+   <article class="dish" data-r style="--d:.2s"><figure><img src="https://images.unsplash.com/photo-1777828831189-333dd10e5970?auto=format&fit=crop&w=800&q=70" loading="lazy" decoding="async" alt="Two bowls of beef pho on a table" width="800" height="600"></figure><div class="b"><span class="vi">Phở Bò</span><h3>Beef pho</h3><p>Slow-simmered broth, rice noodles, tender beef and fresh herbs on the side.</p><span class="tg">Most ordered</span></div></article>
+  </div>
+  <div class="mini">
+   <div data-r><strong>Grilled pork, shrimp and eggroll noodle salad</strong><span>Bún</span></div>
+   <div data-r style="--d:.08s"><strong>Shrimp and squid salad</strong><span>Gỏi Tôm Mực</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="green" id="veg">
+ <div class="drift" aria-hidden="true" id="drift"></div>
+ <div class="wrap g-grid">
+  <div data-r="left"><span class="k">Something for everyone</span><h2>Vegetarian, vegan, and a good cup of tea</h2><p class="muted">A big list of meat-free and vegan dishes, a great tea selection and cold beer. Bring the kids, bring the whole group.</p>
+   <div class="badges"><span>Vegetarian</span><span>Vegan options</span><span>Tea selection</span><span>Beer</span><span>Kid friendly</span><span>Free parking</span></div></div>
+  <div class="g-pic" data-r="right"><img src="https://images.unsplash.com/photo-1590420882553-4f9150b71f92?auto=format&fit=crop&w=900&q=70" loading="lazy" decoding="async" alt="A bowl of soup in a white ceramic bowl" width="900" height="675"></div>
+ </div>
+</section>
+
+<section id="visit">
+ <div class="wrap">
+  <div class="sh" data-r><span class="k">Visit</span><h2>Walk in, sit down, slurp</h2><p class="muted">No reservations needed. Monday, Friday and Saturday afternoons are the busiest.</p></div>
+  <div class="v-grid">
+   <div class="card" data-r style="--d:0s"><h3>Hours</h3><table id="hours">
+    <tr data-d="1"><td>Monday</td><td>10 AM to 7 PM</td></tr><tr data-d="2"><td>Tuesday</td><td>10 AM to 7 PM</td></tr><tr data-d="3"><td>Wednesday</td><td>10 AM to 7 PM</td></tr><tr data-d="4"><td>Thursday</td><td>10 AM to 7 PM</td></tr><tr data-d="5"><td>Friday</td><td>10 AM to 7 PM</td></tr><tr data-d="6"><td>Saturday</td><td>10 AM to 5 PM</td></tr><tr data-d="0"><td>Sunday</td><td>Closed</td></tr></table></div>
+   <div class="card" data-r style="--d:.1s"><h3>Find us</h3><p class="muted" style="font-size:18px">600 Herb Street<br>Anytown, USA</p><p class="muted" style="margin-top:6px">Free lot and street parking.</p><p style="margin-top:18px"><a class="btn btn-h" href="#visit" target="_blank" rel="noopener">Get directions</a></p></div>
+   <div class="card" data-r style="--d:.2s"><h3>Order</h3><p class="muted">Takeout is quick. Call ahead or order online.</p><div class="cta" style="margin-top:18px"><a class="btn btn-b" href="#visit">Order takeout</a><a class="btn btn-o" href="tel:+15550100164">Call</a></div></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap"><span>&copy; <span id="yr"></span> Phở Xanh</span><span>600 Herb Street, Anytown</span><small>Photos: You Le, Kirill Tonkikh, Ananas J, Jamie Trinh and Hong Anh Duong on Unsplash.</small></div></footer>
+<div class="mbar"><a class="btn btn-o" href="tel:+15550100164">Call</a><a class="btn btn-h" href="#visit">Order takeout</a></div>
+<script>
+const dia=document.getElementById('dia'),ll=document.getElementById('ll'),lays=[...dia.querySelectorAll('.lay')];
+function pick(n){dia.classList.add('split');lays.forEach(g=>g.style.opacity=(n===null||+g.dataset.l===n)?1:.25);[...ll.children].forEach(b=>b.classList.toggle('on',+b.dataset.l===n))}
+ll.addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.l)});
+if(document.documentElement.classList.contains('anim')){new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();setTimeout(()=>dia.classList.add('split'),500)}},{threshold:.5}).observe(dia)}else dia.classList.add('split');
+const dr=document.getElementById('drift');for(let i=0;i<9;i++)dr.insertAdjacentHTML('beforeend',`<i style="left:${i*11+3}%;bottom:0;animation-duration:${9+i%4*3}s;animation-delay:-${i*1.7}s"></i>`);
+const H={1:[600,1140],2:[600,1140],3:[600,1140],4:[600,1140],5:[600,1140],6:[600,1020]};
+const now=new Date(),d=now.getDay(),m=now.getHours()*60+now.getMinutes(),t=H[d];
+document.querySelector('#hours tr[data-d="'+d+'"]')?.classList.add('today');
+const st=document.getElementById('st'),tx=document.getElementById('stTxt');
+if(t&&m>=t[0]&&m<t[1]){tx.textContent='Open now until '+(t[1]===1140?'7 PM':'5 PM')}else{st.classList.add('closed');tx.textContent=(d===0||(d===6&&m>=1020))?'Closed now. Open Monday at 10 AM':(m<600?'Closed now. Opens at 10 AM':'Closed now. Opens tomorrow at 10 AM')}
+document.getElementById('yr').textContent=now.getFullYear();
+
+(function(){window.__rv=1;var d=document.documentElement;if(!d.classList.contains('anim'))return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -30px 0px'});
+document.querySelectorAll('[data-r]').forEach(function(el){io.observe(el)});
+window.addEventListener('scroll',function(){d.classList.toggle('scrolled',scrollY>12)},{passive:true});
+})();
+
+</script>
+</body>
+</html>

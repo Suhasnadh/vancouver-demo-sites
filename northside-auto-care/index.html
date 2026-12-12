@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northside Auto Care | Honest Auto Repair in Anytown</title>
+<meta name="description" content="Northside Auto Care: independent auto repair and maintenance for all makes and models. Same-day service on most repairs. Anytown.">
+<meta name="theme-color" content="#0C0C0D">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23FF5A1F'/%3E%3Ctext x='32' y='47' font-size='38' text-anchor='middle' fill='%230C0C0D' font-family='Impact,Arial' font-weight='900'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<script>(function(){var d=document.documentElement;if(window.matchMedia&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){d.classList.add('anim');setTimeout(function(){if(!window.__rv)d.classList.remove('anim')},2500)}})();</script>
+<style>
+:root{--black:#0C0C0D;--asphalt:#151517;--steel:#232327;--edge:#34343A;--orange:#FF5A1F;--orange-d:#E04508;--white:#F5F5F2;--gray:#A4A4A8;--paper:#EFEEEA}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--black);color:var(--white);font-size:17px;line-height:1.6}
+h1,h2,h3,.disp{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:.95}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{width:min(1200px,100% - 36px);margin-inline:auto}
+.notice{background:#000;color:#9B9BA0;font-size:12.5px;text-align:center;padding:7px 14px;border-bottom:1px solid var(--edge)}
+.top{background:var(--orange);color:var(--black);font-weight:800;font-size:14px}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:7px 0}
+.top .addr{display:none}
+.top a{text-decoration:none;white-space:nowrap}
+header{position:sticky;top:0;z-index:40;background:rgba(12,12,13,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--edge)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.logo .mk{flex:none;width:40px;height:40px;background:var(--orange);color:var(--black);display:grid;place-items:center;font-family:Anton;font-size:24px;clip-path:polygon(0 0,100% 0,100% 72%,72% 100%,0 100%)}
+.logo .nm{font-family:Anton;font-size:21px;text-transform:uppercase;letter-spacing:.03em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav ul{display:none;list-style:none;gap:26px;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.08em}
+.nav ul a{text-decoration:none;color:var(--gray);position:relative;padding:6px 0}
+.nav ul a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--orange);transition:right .25s}
+.nav ul a:hover{color:#fff}.nav ul a:hover::after{right:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 24px;font-weight:800;font-size:15px;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:inherit;position:relative;overflow:hidden;transition:color .25s,border-color .25s,transform .2s;isolation:isolate}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;transform:scaleX(0);transform-origin:left;transition:transform .3s cubic-bezier(.6,0,.2,1)}
+.btn:hover::before{transform:scaleX(1)}
+.btn-o{background:var(--orange);color:var(--black)}.btn-o::before{background:#fff}
+.btn-line{border-color:rgba(255,255,255,.5);color:#fff}.btn-line::before{background:#fff}.btn-line:hover{color:var(--black)}
+.btn .arr{transition:transform .25s}.btn:hover .arr{transform:translateX(4px)}
+.nav .btn{display:none;padding:11px 18px;font-size:13px}
+
+/* hero */
+.hero{position:relative;min-height:min(92vh,760px);display:flex;align-items:flex-end;overflow:hidden;background:var(--asphalt)}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:60% 50%}
+.anim .hero-bg img{animation:kb 22s ease-out both}
+@keyframes kb{from{transform:scale(1.18)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,12,13,.35) 0%,rgba(12,12,13,.55) 40%,rgba(12,12,13,.96) 88%)}
+.hero .wrap{position:relative;z-index:2;padding:120px 0 40px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--orange);margin-bottom:16px}
+.eyebrow::before{content:"";width:28px;height:3px;background:var(--orange)}
+.hero h1{font-size:clamp(50px,12.5vw,128px)}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .ln>span{display:block}
+.anim .hero h1 .ln>span{animation:up 1s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d)}
+@keyframes up{from{transform:translateY(105%)}to{transform:none}}
+.hero h1 .out{color:transparent;-webkit-text-stroke:2px #fff}
+.hero h1 .or{color:var(--orange)}
+.hero p{max-width:560px;color:#D4D4D6;font-size:clamp(17px,2vw,20px);margin:20px 0 28px}
+.anim .fade{animation:fd .9s ease both;animation-delay:var(--d)}
+@keyframes fd{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.stats{position:relative;z-index:2;display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--edge);background:var(--black)}
+.stats div{padding:22px 18px;border-right:1px solid var(--edge);border-bottom:1px solid var(--edge)}
+.stats b{display:block;font-family:Anton;font-size:clamp(34px,5vw,48px);line-height:1;color:#fff}
+.stats b em{font-style:normal;color:var(--orange)}
+.stats span{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--gray)}
+
+/* hazard + ticker */
+.hazard{height:14px;background:repeating-linear-gradient(-45deg,var(--orange) 0 18px,var(--black) 18px 36px);background-size:51px 51px;animation:haz 2.5s linear infinite}
+@keyframes haz{to{background-position:51px 0}}
+.ticker{overflow:hidden;background:var(--asphalt);border-bottom:1px solid var(--edge);padding:16px 0}
+.ticker .track{display:flex;width:max-content;animation:tk 30s linear infinite}
+.ticker span{font-family:Anton;font-size:clamp(30px,5vw,44px);text-transform:uppercase;padding:0 22px;white-space:nowrap;line-height:1}
+.ticker span:nth-child(even){color:transparent;-webkit-text-stroke:1.5px var(--gray)}
+.ticker span::after{content:"/";color:var(--orange);-webkit-text-stroke:0;margin-left:44px}
+@keyframes tk{to{transform:translateX(-50%)}}
+
+section{padding:84px 0}
+.sh{display:grid;gap:14px;margin-bottom:40px}
+.sh .k{font-weight:800;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--orange)}
+.sh h2{font-size:clamp(42px,7vw,76px)}
+.sh p{color:var(--gray);max-width:540px}
+
+/* services grid */
+.grid{display:grid;grid-template-columns:1fr;border-top:1px solid var(--edge);border-left:1px solid var(--edge)}
+.svc{position:relative;padding:26px 22px 26px;border-right:1px solid var(--edge);border-bottom:1px solid var(--edge);overflow:hidden;transition:background .3s}
+.svc::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--orange);transform:scaleY(0);transform-origin:bottom;transition:transform .35s cubic-bezier(.6,0,.2,1)}
+.svc:hover{background:var(--asphalt)}.svc:hover::before{transform:scaleY(1)}
+.svc .no{font-family:Anton;font-size:15px;color:var(--orange);letter-spacing:.1em}
+.svc svg{width:34px;height:34px;margin:14px 0 12px;transition:transform .4s}
+.svc:hover svg{transform:rotate(-12deg) scale(1.1)}
+.svc h3{font-size:26px;margin-bottom:6px}
+.svc p{color:var(--gray);font-size:15.5px}
+
+/* split */
+.split{display:grid;background:var(--paper);color:var(--black)}
+.split .pic{position:relative;min-height:300px;overflow:hidden}
+.split .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.split:hover .pic img{transform:scale(1.04)}
+.split .pic .lbl{position:absolute;left:0;bottom:0;background:var(--orange);color:var(--black);font-family:Anton;font-size:20px;text-transform:uppercase;padding:10px 16px}
+.split .txt{padding:64px 22px}
+.split .sh p{color:#55555A}
+.why{display:grid;gap:0;border-top:2px solid var(--black)}
+.why div{display:grid;grid-template-columns:56px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid #CFCFCB}
+.why .n{font-family:Anton;font-size:40px;line-height:1;color:var(--orange)}
+.why h3{font-size:24px;margin-bottom:4px}
+.why p{color:#55555A;font-size:15.5px}
+
+/* booking */
+.book{position:relative;overflow:hidden}
+.book-bg{position:absolute;inset:0;opacity:.22}
+.book-bg img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.1)}
+.book::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--black) 30%,rgba(12,12,13,.6));z-index:1}
+.book .wrap{position:relative;z-index:2;display:grid;gap:40px;align-items:start}
+.next{list-style:none;display:grid;gap:14px;margin-top:8px}
+.next li{display:flex;gap:14px;align-items:center;font-weight:700}
+.next li b{flex:none;width:36px;height:36px;display:grid;place-items:center;border:2px solid var(--orange);color:var(--orange);font-family:Anton;font-weight:400}
+.form{background:var(--white);color:var(--black);padding:26px 22px;border-top:6px solid var(--orange);box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.form h3{font-size:32px;margin-bottom:4px}
+.form>p{color:#55555A;font-size:15px;margin-bottom:10px}
+.form label{display:block;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin:14px 0 6px}
+.form input,.form select{width:100%;padding:13px 14px;border:2px solid #D3D3CF;background:#fff;font:inherit;font-size:16px;border-radius:0;transition:border-color .2s}
+.form input:focus,.form select:focus{outline:none;border-color:var(--orange)}
+.form .btn{width:100%;margin-top:20px}
+.form-note{font-size:13px;color:#66666B;margin-top:10px;text-align:center}
+.done{display:none;padding:26px 0;text-align:center}
+
+/* story */
+.story .wrap{display:grid;gap:40px;align-items:center}
+.story .pic{position:relative}
+.story .pic img{width:100%;aspect-ratio:4/3;object-fit:cover;filter:grayscale(.2)}
+.story .pic::after{content:"";position:absolute;inset:14px -14px -14px 14px;border:2px solid var(--orange);z-index:-1}
+.story .pic{z-index:0;margin-right:14px}
+.tl{display:grid;gap:0;margin-top:26px;border-left:2px solid var(--edge)}
+.tl div{position:relative;padding:0 0 22px 24px}
+.tl div::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;background:var(--orange)}
+.tl b{font-family:Anton;font-size:24px;text-transform:uppercase;display:block;line-height:1.1}
+.tl span{color:var(--gray)}
+
+/* visit */
+.visit{background:var(--asphalt);border-top:1px solid var(--edge)}
+.vgrid{display:grid;border-top:1px solid var(--edge);border-left:1px solid var(--edge)}
+.vgrid>div{padding:28px 22px;border-right:1px solid var(--edge);border-bottom:1px solid var(--edge)}
+.vgrid h3{font-size:28px;margin-bottom:14px}
+.hours{width:100%;border-collapse:collapse;font-size:15.5px}
+.hours td{padding:8px 0;border-bottom:1px solid var(--edge)}
+.hours td:last-child{text-align:right;font-weight:700}
+.hours tr.today td{color:var(--orange)}
+.status{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:7px 12px;background:rgba(60,200,120,.14);color:#7BE3A6}
+.status::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;animation:pulse 1.6s infinite}
+.status.closed{background:rgba(255,90,31,.14);color:#FF9A70}
+@keyframes pulse{50%{opacity:.3}}
+.muted{color:var(--gray)}
+footer{background:#000;color:#77777C;padding:28px 0 104px;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer small{display:block;width:100%;font-size:12px;color:#5C5C61}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr;background:var(--black);border-top:1px solid var(--edge)}
+.mbar .btn{padding:17px 10px;border:0}
+.mbar .btn-dk{color:#fff}
+@media(min-width:600px){.grid{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:repeat(4,1fr)}.top .addr{display:inline}.top .hrs{display:none}}
+@media(min-width:900px){
+ .nav ul{display:flex}.nav .btn{display:inline-flex}
+ .hero .wrap{padding:140px 0 56px}
+ .hero::after{background:linear-gradient(90deg,rgba(12,12,13,.95) 0%,rgba(12,12,13,.7) 45%,rgba(12,12,13,.2) 100%),linear-gradient(180deg,transparent 60%,rgba(12,12,13,.9))}
+ .grid{grid-template-columns:repeat(4,1fr)}
+ .split{grid-template-columns:1fr 1fr}
+ .split .txt{padding:90px 60px}
+ .book .wrap{grid-template-columns:1fr 1fr}
+ .form{padding:34px}
+ .story .wrap{grid-template-columns:1fr 1fr}
+ .vgrid{grid-template-columns:repeat(3,1fr)}
+ .mbar{display:none}
+ footer{padding-bottom:28px}
+}
+
+html{overflow-x:hidden}@supports(overflow:clip){html{overflow-x:clip}}
+.anim [data-r]{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.75,.2,1);transition-delay:var(--d,0s)}
+.anim [data-r="left"]{transform:translateX(-34px)}
+.anim [data-r="right"]{transform:translateX(34px)}
+.anim [data-r="zoom"]{transform:scale(.92)}
+.anim [data-r].in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AutoRepair", "name": "Northside Auto Care", "telephone": "+1-555-010-0145", "openingHours": "Mo-Fr 08:00-17:00"}</script>
+<style></style>
+</head>
+<body>
+<div class="notice">Sample website design. The business name and details on this page are placeholders.</div>
+<div class="top"><div class="wrap"><span class="addr">200 Station Road, Anytown · Mon to Fri, 8 AM to 5 PM</span><span class="hrs">Mon to Fri, 8 AM to 5 PM</span><a href="tel:+15550100145">Call (555) 010-0145</a></div></div>
+<header>
+ <nav class="wrap nav" aria-label="Main">
+  <a class="logo" href="#top"><span class="mk">N</span><span class="nm">Northside Auto Care</span></a>
+  <ul><li><a href="#services">Services</a></li><li><a href="#why">Why us</a></li><li><a href="#about">About</a></li><li><a href="#visit">Visit</a></li></ul>
+  <a class="btn btn-o" href="#book">Book service</a>
+ </nav>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+ <div class="hero-bg"><img src="https://images.unsplash.com/photo-1625047509248-ec889cbff17f?auto=format&fit=crop&w=1600&q=70" srcset="https://images.unsplash.com/photo-1625047509248-ec889cbff17f?auto=format&fit=crop&w=640&q=70 640w, https://images.unsplash.com/photo-1625047509248-ec889cbff17f?auto=format&fit=crop&w=1000&q=70 1000w, https://images.unsplash.com/photo-1625047509248-ec889cbff17f?auto=format&fit=crop&w=1600&q=70 1600w, https://images.unsplash.com/photo-1625047509248-ec889cbff17f?auto=format&fit=crop&w=2200&q=70 2200w" sizes="100vw" alt="A mechanic leaning over an open engine bay" width="1600" height="1067" fetchpriority="high"></div>
+ <div class="wrap">
+  <span class="eyebrow fade" style="--d:.1s">Independent, family-run auto repair</span>
+  <h1><span class="ln"><span style="--d:.15s">Honest repairs.</span></span><span class="ln"><span class="out" style="--d:.3s">Done right</span></span><span class="ln"><span class="or" style="--d:.45s">the first time.</span></span></h1>
+  <p class="fade" style="--d:.7s">Complete maintenance and repair for every make and model, from American classics to brand-new imports.</p>
+  <div class="cta fade" style="--d:.85s"><a class="btn btn-o" href="#book">Request an appointment <span class="arr">&rarr;</span></a><a class="btn btn-line" href="tel:+15550100145">Call (555) 010-0145</a></div>
+ </div>
+</section>
+<div class="stats">
+ <div data-r><b>25+ years</b><span>in the neighborhood</span></div>
+ <div data-r style="--d:.08s"><b><em class="count" data-to="6">6</em> bays</b><span>under one roof</span></div>
+ <div data-r style="--d:.16s"><b>Same day</b><span>on most services</span></div>
+ <div data-r style="--d:.24s"><b>All makes</b><span>classic to brand new</span></div>
+</div>
+<div class="hazard" aria-hidden="true"></div>
+<div class="ticker" aria-hidden="true"><div class="track">
+ <span>Diagnostics</span><span>Brakes</span><span>Oil &amp; maintenance</span><span>Tires &amp; alignment</span><span>A/C &amp; heating</span><span>Electrical</span><span>Transmission</span><span>Suspension</span>
+ <span>Diagnostics</span><span>Brakes</span><span>Oil &amp; maintenance</span><span>Tires &amp; alignment</span><span>A/C &amp; heating</span><span>Electrical</span><span>Transmission</span><span>Suspension</span>
+</div></div>
+
+<section id="services">
+ <div class="wrap">
+  <div class="sh" data-r><span class="k">Services</span><h2>Everything your car needs.<br>One roof.</h2><p>Domestic and import, daily drivers and collectibles. If you don't see it here, just call and ask.</p></div>
+  <div class="grid" id="svcList"></div>
+ </div>
+</section>
+
+<section class="split" id="why" style="padding:0">
+ <div class="pic"><img src="https://images.unsplash.com/photo-1727893119356-1702fe921cf9?auto=format&fit=crop&w=1200&q=70" srcset="https://images.unsplash.com/photo-1727893119356-1702fe921cf9?auto=format&fit=crop&w=640&q=70 640w, https://images.unsplash.com/photo-1727893119356-1702fe921cf9?auto=format&fit=crop&w=1000&q=70 1000w, https://images.unsplash.com/photo-1727893119356-1702fe921cf9?auto=format&fit=crop&w=1400&q=70 1400w" sizes="(min-width:900px) 50vw, 100vw" loading="lazy" decoding="async" alt="Mechanics working on cars in a bright repair workshop" width="1200" height="800"><span class="lbl">Six bays. Zero runaround.</span></div>
+ <div class="txt">
+  <div class="sh" data-r><span class="k">Why drivers stay</span><h2>Dealer-level work. Neighborhood-shop feel.</h2></div>
+  <div class="why">
+   <div data-r><span class="n">01</span><div><h3>Only what's needed</h3><p>We fix the problem you came in with, explain it plainly, and skip the upsell.</p></div></div>
+   <div data-r style="--d:.1s"><span class="n">02</span><div><h3>ASE certified technicians</h3><p>Ongoing training and modern diagnostic tools keep us current on every make.</p></div></div>
+   <div data-r style="--d:.2s"><span class="n">03</span><div><h3>Built around your day</h3><p>Early bird drop-off, local shuttle service and towing when you need it.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="book" id="book">
+ <div class="book-bg" aria-hidden="true"><img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1400&q=70" loading="lazy" decoding="async" alt="" width="1200" height="800"></div>
+ <div class="wrap">
+  <div data-r="left">
+   <div class="sh"><span class="k">Book service</span><h2>Tell us what's wrong.<br>We'll call you back.</h2><p>Send a request any time. We'll call to confirm a time that works for you.</p></div>
+   <ul class="next"><li><b>1</b>Send the form or call the shop</li><li><b>2</b>We call to confirm a drop-off time</li><li><b>3</b>We explain the fix before we start</li></ul>
+  </div>
+  <div class="form" data-r="right">
+   <form id="bookForm">
+    <h3>Request an appointment</h3>
+    <p>Takes about a minute.</p>
+    <label for="nm">Your name</label><input id="nm" required autocomplete="name">
+    <label for="ph">Phone</label><input id="ph" type="tel" required autocomplete="tel">
+    <label for="vh">Vehicle</label><input id="vh" placeholder="Year, make, model">
+    <label for="sv">What do you need?</label>
+    <select id="sv"><option>Not sure, needs a diagnosis</option><option>Oil change &amp; maintenance</option><option>Brakes</option><option>Check engine light</option><option>Tires &amp; alignment</option><option>A/C or heating</option><option>Something else</option></select>
+    <button class="btn btn-o" type="submit">Send request <span class="arr">&rarr;</span></button>
+    <p class="form-note">Prefer to talk? Call <a href="tel:+15550100145">(555) 010-0145</a></p>
+   </form>
+   <div class="done" id="done"><h3>Thanks!</h3><p style="color:#55555A">This is a demo, so nothing was sent. On the live site, your request goes straight to the shop.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="story" id="about">
+ <div class="wrap">
+  <div class="pic" data-r="left"><img src="https://images.unsplash.com/photo-1645445522156-9ac06bc7a767?auto=format&fit=crop&w=1200&q=70" srcset="https://images.unsplash.com/photo-1645445522156-9ac06bc7a767?auto=format&fit=crop&w=640&q=70 640w, https://images.unsplash.com/photo-1645445522156-9ac06bc7a767?auto=format&fit=crop&w=1000&q=70 1000w, https://images.unsplash.com/photo-1645445522156-9ac06bc7a767?auto=format&fit=crop&w=1400&q=70 1400w" sizes="(min-width:900px) 50vw, 100vw" loading="lazy" decoding="async" alt="A technician mounting a wheel in the shop" width="1200" height="900"></div>
+  <div data-r="right">
+   <div class="sh" style="margin-bottom:0"><span class="k">Our story</span><h2>From a one-man garage to a six-bay shop</h2><p>Our founder started out as a one-man garage with a simple idea: an honest, reliable alternative for complete car care. Today it&rsquo;s a six-bay shop with the same promise.</p></div>
+   <div class="tl"><div><b>Day one</b><span>A one-man garage opens its doors</span></div><div><b>Growing</b><span>More bays, more technicians, same promise</span></div><div><b>Today</b><span>A six-bay shop serving the whole area</span></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="visit" id="visit">
+ <div class="wrap">
+  <div class="sh" data-r><span class="k">Hours &amp; location</span><h2>Easy to find. Easy to reach.</h2></div>
+  <div class="vgrid">
+   <div data-r><h3>Shop hours</h3>
+    <table class="hours" id="hours"><tbody>
+     <tr data-d="1"><td>Monday</td><td>8 AM to 5 PM</td></tr><tr data-d="2"><td>Tuesday</td><td>8 AM to 5 PM</td></tr><tr data-d="3"><td>Wednesday</td><td>8 AM to 5 PM</td></tr><tr data-d="4"><td>Thursday</td><td>8 AM to 5 PM</td></tr><tr data-d="5"><td>Friday</td><td>8 AM to 5 PM</td></tr><tr data-d="6"><td>Saturday</td><td>Closed</td></tr><tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+    </tbody></table><span class="status" id="st"></span>
+   </div>
+   <div data-r style="--d:.1s"><h3>Address</h3><p class="muted">200 Station Road<br>Anytown, USA</p><p style="margin-top:20px"><a class="btn btn-line" href="#visit" target="_blank" rel="noopener">Get directions <span class="arr">&rarr;</span></a></p></div>
+   <div data-r style="--d:.2s"><h3>Talk to us</h3><p class="muted">Questions, quotes or a quick check on your car's status.</p><p style="margin-top:20px"><a class="btn btn-o" href="tel:+15550100145">Call (555) 010-0145</a></p></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap"><span>© <span id="yr"></span> Northside Auto Care</span><span>200 Station Road, Anytown</span><small>Photos: Kate Ibragimova, Mehmet Talha Onuk, Christian Buehner and Jimmy Nilsson Masth on Unsplash.</small></div></footer>
+<div class="mbar"><a class="btn btn-dk" href="tel:+15550100145">Call</a><a class="btn btn-o" href="#book">Book</a></div>
+<script>
+const svcs=[["Check engine light","Diagnostics to find the real cause, fast.","M4 14h3l2-5h6l2 5h3v4H4z"],["Oil change & maintenance","Routine service that won't void your factory warranty.","M12 3c3 5 5 7 5 10a5 5 0 0 1-10 0c0-3 2-5 5-10z"],["Brakes","Pads, rotors and full brake system repair.","M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16zm0 5a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"],["Tires & alignment","Balancing, TPMS, alignment, plus free rotation and flat checks.","M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm0 4a5 5 0 1 1 0 10 5 5 0 0 1 0-10z"],["A/C & heating","Stay cool in August and warm in January.","M12 2v20M2 12h20M5 5l14 14M19 5L5 19"],["Electrical","Batteries, starters and electrical diagnosis.","M13 2L4 14h7l-1 8 9-12h-7z"],["Transmission","Service and repair for automatic and manual.","M6 4v16M12 4v16M18 4v8M6 12h12"],["Suspension & exhaust","Shocks, struts, timing belts, radiators and exhaust.","M4 18h16M7 18V8l5-4 5 4v10"]];
+const list=document.getElementById('svcList');
+svcs.forEach(([t,d,p],i)=>{list.insertAdjacentHTML('beforeend',`<article class="svc" data-r style="--d:${(i%4)*0.08}s"><span class="no">${String(i+1).padStart(2,'0')}</span><svg viewBox="0 0 24 24" fill="none" stroke="#FF5A1F" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="${p}"/></svg><h3>${t}</h3><p>${d}</p></article>`)});
+document.getElementById('bookForm').addEventListener('submit',e=>{e.preventDefault();e.target.style.display='none';document.getElementById('done').style.display='block'});
+const now=new Date(),d=now.getDay(),h=now.getHours();
+document.querySelector('#hours tr[data-d="'+d+'"]')?.classList.add('today');
+const open=d>=1&&d<=5&&h>=8&&h<17,st=document.getElementById('st');st.textContent=open?'Open now':'Closed now';if(!open)st.classList.add('closed');
+document.getElementById('yr').textContent=now.getFullYear();
+if(document.documentElement.classList.contains('anim')){const c=document.querySelector('.count');const o=new IntersectionObserver(es=>{if(es[0].isIntersecting){o.disconnect();let n=0;const t=setInterval(()=>{c.textContent=++n;if(n>=6)clearInterval(t)},120);c.textContent=0}});o.observe(c)}
+
+(function(){window.__rv=1;var d=document.documentElement;if(!d.classList.contains('anim'))return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -30px 0px'});
+document.querySelectorAll('[data-r]').forEach(function(el){io.observe(el)});
+window.addEventListener('scroll',function(){d.classList.toggle('scrolled',scrollY>12)},{passive:true});
+})();
+
+</script>
+</body>
+</html>
